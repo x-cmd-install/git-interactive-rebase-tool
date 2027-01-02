@@ -11,13 +11,6 @@
     - jakub@jirutka.cz
   licenses:
     - GPL-3.0-or-later
-- repo: homebrew
-  srcname: git-interactive-rebase-tool
-  visiblename: git-interactive-rebase-tool
-  version: 2.4.1
-  origversion: null
-  status: newest
-  summary: Native sequence editor for Git interactive rebase
 - repo: alpine_3_18
   subrepo: community
   srcname: git-interactive-rebase-tool
@@ -161,6 +154,18 @@
     - jakub@jirutka.cz
   licenses:
     - GPL-3.0-or-later
+- repo: aur
+  srcname: git-interactive-rebase-tool-bin
+  binname: git-interactive-rebase-tool-bin
+  visiblename: git-interactive-rebase-tool-bin
+  version: 2.4.1
+  origversion: 2.4.1-1
+  status: newest
+  summary: Native cross-platform full feature terminal-based sequence editor for git interactive rebase
+  maintainers:
+    - funami@aur
+  licenses:
+    - GPL3
 - repo: alpine_3_24
   subrepo: community
   srcname: git-interactive-rebase-tool
@@ -213,15 +218,6 @@
     - jakub@jirutka.cz
   licenses:
     - GPL-3.0-or-later
-- repo: scoop
-  subrepo: main
-  binname: git-interactive-rebase-tool
-  visiblename: git-interactive-rebase-tool
-  version: 2.4.1
-  origversion: null
-  status: newest
-  licenses:
-    - GPL-3.0-only
 - repo: alpine_edge
   subrepo: community
   srcname: git-interactive-rebase-tool
@@ -273,18 +269,6 @@
   licenses:
     - GPL-3.0-only
 - repo: aur
-  srcname: git-interactive-rebase-tool-bin
-  binname: git-interactive-rebase-tool-bin
-  visiblename: git-interactive-rebase-tool-bin
-  version: 2.4.1
-  origversion: 2.4.1-1
-  status: newest
-  summary: Native cross-platform full feature terminal-based sequence editor for git interactive rebase
-  maintainers:
-    - funami@aur
-  licenses:
-    - GPL3
-- repo: aur
   srcname: git-interactive-rebase-tool-git
   binname: git-interactive-rebase-tool-git
   visiblename: git-interactive-rebase-tool-git
@@ -333,6 +317,13 @@
   origversion: null
   status: newest
   summary: Terminal based sequence editor for git interactive rebase
+- repo: homebrew
+  srcname: git-interactive-rebase-tool
+  visiblename: git-interactive-rebase-tool
+  version: 2.4.1
+  origversion: null
+  status: newest
+  summary: Native sequence editor for Git interactive rebase
 - repo: macports
   srcname: devel/git-interactive-rebase-tool
   binname: git-interactive-rebase-tool
@@ -445,3 +436,48 @@
   version: 1.2.1
   origversion: 1.2.1-1
   status: outdated
+- repo: scoop
+  subrepo: main
+  binname: git-interactive-rebase-tool
+  visiblename: git-interactive-rebase-tool
+  version: 2.4.1
+  origversion: null
+  status: newest
+  licenses:
+    - GPL-3.0-only
+- repo: vaur
+  srcname: git-interactive-rebase-tool
+  binname: git-interactive-rebase-tool
+  visiblename: git-interactive-rebase-tool
+  version: 2.4.1
+  origversion: 2.4.1-2
+  status: newest
+  summary: Terminal-based sequence editor for git interactive rebase
+  maintainers:
+    - intelfx@aur
+  licenses:
+    - GPL-3.0-only
+- repo: vaur
+  srcname: git-interactive-rebase-tool-bin
+  binname: git-interactive-rebase-tool-bin
+  visiblename: git-interactive-rebase-tool-bin
+  version: 2.4.1
+  origversion: 2.4.1-1
+  status: newest
+  summary: Native cross-platform full feature terminal-based sequence editor for git interactive rebase
+  maintainers:
+    - funami@aur
+  licenses:
+    - GPL3
+- repo: vaur
+  srcname: git-interactive-rebase-tool-git
+  binname: git-interactive-rebase-tool-git
+  visiblename: git-interactive-rebase-tool-git
+  version: 2.1.0.r583.a179df6
+  origversion: 2.1.0.r583.a179df6-1
+  status: rolling
+  summary: An improved sequence editor for interactive git-rebase
+  maintainers:
+    - kr1ss@aur
+  licenses:
+    - GPL3
